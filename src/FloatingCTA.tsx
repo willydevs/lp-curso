@@ -28,7 +28,7 @@ export function FloatingCTA() {
                         variant="glow"
                         size="lg"
                         className="w-full text-lg font-bold shadow-2xl"
-                        onClick={() => window.open('https://go.pepperpay.com.br/lylqo', '_blank')}
+                        onClick={() => window.open('https://go.centerpag.com/PPU38CQ7B6C', '_blank')}
                     >
                         Quero entrar por R$ 97
                     </Button>

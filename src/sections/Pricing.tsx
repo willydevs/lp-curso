@@ -44,7 +44,7 @@ export function Pricing() {
                             variant="glow"
                             size="lg"
                             className="w-full text-lg h-14 font-extrabold tracking-wide uppercase"
-                            onClick={() => window.open('https://go.pepperpay.com.br/lylqo', '_blank')}
+                            onClick={() => window.open('https://go.centerpag.com/PPU38CQ7B6C', '_blank')}
                         >
                             Quero entrar agora
                         </Button>

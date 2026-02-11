@@ -41,7 +41,7 @@ export function Hero() {
                             <Button
                                 size="lg"
                                 className="min-w-[200px] text-lg hover:scale-105 transition-transform"
-                                onClick={() => window.open('https://go.pepperpay.com.br/lylqo', '_blank')}
+                                onClick={() => window.open('https://go.centerpag.com/PPU38CQ7B6C', '_blank')}
                             >
                                 Quero começar a lucrar
                             </Button>
@@ -105,7 +105,7 @@ export function Hero() {
                             <Button
                                 size="lg"
                                 className="w-full sm:w-auto h-16 text-lg px-8"
-                                onClick={() => window.open('https://go.pepperpay.com.br/lylqo', '_blank')}
+                                onClick={() => window.open('https://go.centerpag.com/PPU38CQ7B6C', '_blank')}
                             >
                                 Garantir acesso (R$ 97)
                                 <ChevronRight className="ml-2 w-5 h-5" />
